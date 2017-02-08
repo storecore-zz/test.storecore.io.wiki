@@ -1,5 +1,3 @@
-# How to write a blog item
-
 Create a markdown file `.md` in `content/blog` and name it like `why-corestore-is-awesome.md`.
 Start editing the file and place the following code at the top of the file. 
 
