@@ -1,0 +1,1 @@
+www.storecore.io - Introducing storecore, a new european e-commerce platform
