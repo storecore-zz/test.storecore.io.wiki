@@ -1,0 +1,1 @@
+The blog pages are located in `content/blog` and are formatted in [markdown](https://guides.github.com/features/mastering-markdown/) format.
