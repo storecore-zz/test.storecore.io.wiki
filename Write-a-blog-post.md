@@ -1,5 +1,5 @@
 Create a markdown file `.md` in `content/blog` and name it like `why-corestore-is-awesome.md`.
-Start editing the file and place the following code at the top of the file. 
+Start editing the file and place the following code at the top of the file. The blog post should be written in [markdown](https://guides.github.com/features/mastering-markdown/) style.
 
 ```
 ---
@@ -11,5 +11,5 @@ date: 2017-02-08
 categories: [ "category1", "category2", "..." ]
 ---
 
-<content>
+<The blog post>
 ```
