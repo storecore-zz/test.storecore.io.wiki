@@ -1,1 +1,1 @@
-* [[Welcome||/wiki]]
+* [[Welcome||/Welcome]]
