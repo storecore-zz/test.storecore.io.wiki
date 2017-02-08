@@ -1,2 +1,2 @@
-* [[Welcome||/]]
-    * [[Blog|/Blog]]
+* [[Welcome|/]]
+    * [[Blog|Blog]]
